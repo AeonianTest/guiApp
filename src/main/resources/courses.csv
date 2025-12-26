@@ -1,0 +1,11 @@
+COURSE NAME,LOCATION,DAY,COURSE FEE (AUD),#ENROLLED SEATS,#TOTAL SEATS
+Introduction to Java,Computer Lab A,Mon,25,10,50
+Introduction to Java,Computer Lab A,Wed,25,15,50
+Database Design,Conference Room B,Fri,30,20,40
+Database Design,Conference Room B,Sun,35,25,40
+Web Development,Computer Lab C,Tue,40,8,20
+Web Development,Computer Lab C,Sat,45,12,20
+Data Structures,Main Hall,Thu,20,30,60
+Data Structures,Main Hall,Sat,22,35,60
+Software Engineering,Workshop Room,Mon,28,5,15
+

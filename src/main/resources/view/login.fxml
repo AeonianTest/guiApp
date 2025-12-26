@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+<VBox spacing="12.0" alignment="CENTER" xmlns:fx="http://javafx.com/fxml" fx:controller="courseenroll.controller.LoginController" stylesheets="@styles.css">
+    <children>
+        <Label text="CourseEnroll" style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+        <GridPane hgap="10" vgap="10">
+            <columnConstraints>
+                <ColumnConstraints halignment="RIGHT" minWidth="120" />
+                <ColumnConstraints halignment="LEFT" minWidth="220" hgrow="ALWAYS" />
+            </columnConstraints>
+            <children>
+                <Label text="Username:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                <TextField fx:id="usernameField" promptText="Enter username" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+                <Label text="Password:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                <PasswordField fx:id="passwordField" promptText="Enter password" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+                <Button text="Login" onAction="#onLogin" GridPane.rowIndex="2" GridPane.columnIndex="1" maxWidth="Infinity" />
+                <Hyperlink text="Create account" onAction="#goToSignup" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+                <Label fx:id="messageLabel" GridPane.rowIndex="4" GridPane.columnIndex="1" />
+            </children>
+        </GridPane>
+    </children>
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+</VBox>
